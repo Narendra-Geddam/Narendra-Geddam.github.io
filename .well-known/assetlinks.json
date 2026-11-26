@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.narendrageddam.monthlybudget",
+      "sha256_cert_fingerprints": [
+        "F0:79:FF:63:25:BA:99:67:41:3C:54:20:6C:50:D9:C3:78:26:29:6D:98:D1:26:0C:9D:8B:9D:81:39:3B:B3:9B"
+      ]
+    }
+  }
+]
